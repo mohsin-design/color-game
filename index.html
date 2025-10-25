@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Color Confusion Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- INTRO PAGE -->
+  <div id="intro-page" class="page active">
+    <h1>🎨 Color Confusion 🎮</h1>
+    <p class="intro-text">
+      Welcome to <strong>Color Confusion</strong>!<br><br>
+      The challenge is simple but tricky 👀<br><br>
+      You’ll see a word written in a color.<br>
+      Your task is to <strong>select the color of the text</strong> – not the word itself.<br><br>
+      Each word must be answered before the timer runs out!<br><br>
+      Are you ready to test your brain and reflexes?
+    </p>
+    <button id="start-btn">Start Game</button>
+    <footer>Designed by <span class="designer">Mohsin Shahbaz</span></footer>
+  </div>
+
+  <!-- GAME PAGE -->
+  <div id="game-page" class="page">
+    <h1>Color Confusion</h1>
+    <p class="instruction">Select the color of the text below 👇</p>
+
+    <div id="word-display">RED</div>
+
+    <div class="buttons">
+      <button class="color-btn" data-color="red">Red</button>
+      <button class="color-btn" data-color="blue">Blue</button>
+      <button class="color-btn" data-color="green">Green</button>
+      <button class="color-btn" data-color="yellow">Yellow</button>
+    </div>
+
+    <div class="info">
+      <div class="score">Score: <span id="score">0</span></div>
+      <div class="timer">Time: <span id="time-left">5</span>s</div>
+    </div>
+
+    <button id="back-btn">Back to Home</button>
+    <footer>Designed by <span class="designer">Mohsin Shahbaz</span></footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
